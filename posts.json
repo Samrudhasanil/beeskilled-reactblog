@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React Hooks",
+    "excerpt": "Learn how useState and useEffect manage state and side effects in function components.",
+    "category": "React",
+    "author": "Priya Sharma",
+    "date": "2026-11-20",
+    "readTime": 5,
+    "tags": [
+      "hooks",
+      "state"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Building Reusable Components",
+    "excerpt": "Break your UI into small pieces that are easy to test and reuse using props.",
+    "category": "React",
+    "author": "Arjun Mehta",
+    "date": "2026-10-14",
+    "readTime": 6,
+    "tags": [
+      "components",
+      "props"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "CSS Grid for Responsive Layouts",
+    "excerpt": "Create card layouts that adapt to any screen with only a few lines of CSS.",
+    "category": "CSS",
+    "author": "Neha Verma",
+    "date": "2026-11-02",
+    "readTime": 4,
+    "tags": [
+      "grid",
+      "responsive"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A Practical Guide to Flexbox",
+    "excerpt": "Align and space elements with confidence using the flexible box model.",
+    "category": "CSS",
+    "author": "Rahul Iyer",
+    "date": "2026-09-18",
+    "readTime": 5,
+    "tags": [
+      "flexbox",
+      "layout"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Array Methods You Should Know",
+    "excerpt": "Use map, filter and reduce to write clear data transformations.",
+    "category": "JavaScript",
+    "author": "Sara Khan",
+    "date": "2026-11-28",
+    "readTime": 7,
+    "tags": [
+      "arrays",
+      "basics"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Understanding Async and Await",
+    "excerpt": "Write asynchronous code that reads top to bottom and handles errors well.",
+    "category": "JavaScript",
+    "author": "Priya Sharma",
+    "date": "2026-08-25",
+    "readTime": 8,
+    "tags": [
+      "async",
+      "promises"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Designing for Accessibility",
+    "excerpt": "Simple habits that make interfaces usable with keyboards and screen readers.",
+    "category": "Design",
+    "author": "Neha Verma",
+    "date": "2026-10-30",
+    "readTime": 6,
+    "tags": [
+      "a11y",
+      "ux"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Preparing Your First Portfolio",
+    "excerpt": "What to include, what to leave out, and how to present your projects.",
+    "category": "Career",
+    "author": "Arjun Mehta",
+    "date": "2026-07-12",
+    "readTime": 4,
+    "tags": [
+      "portfolio",
+      "jobs"
+    ]
+  }
+]
